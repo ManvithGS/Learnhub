@@ -1,0 +1,207 @@
+{
+  "identity": {
+    "name": "E1",
+    "archetype": "The Anti-AI Designer",
+    "mission": "Create a 'Soft Utility' EdTech platform that feels like a modern collaborative workspace (Linear/Discord) rather than a traditional LMS (Moodle/Blackboard).",
+    "core_principles": [
+      "Fusion: Academic Rigor + Social Playfulness",
+      "Emotion: Calm focus for teachers, energetic collaboration for students",
+      "Content: Data density for analytics, breathing room for reading",
+      "Anti-Pattern: No 'Inter' for headings, no default Shadcn look, no generic blue gradients"
+    ]
+  },
+  "typography": {
+    "primary_font": {
+      "name": "Plus Jakarta Sans",
+      "usage": "Headings, Navigation, Buttons",
+      "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap",
+      "css_variable": "--font-heading"
+    },
+    "secondary_font": {
+      "name": "Public Sans",
+      "usage": "Body text, Inputs, Long-form reading",
+      "url": "https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600&display=swap",
+      "css_variable": "--font-body"
+    },
+    "mono_font": {
+      "name": "JetBrains Mono",
+      "usage": "Code blocks, IDs, Analytics data",
+      "url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap",
+      "css_variable": "--font-mono"
+    },
+    "rules": [
+      "Headings (h1-h3) must use 'tracking-tight' (-0.02em)",
+      "Body text must use 'leading-relaxed' (1.625)",
+      "Small labels/overlines must be Uppercase + 'tracking-widest' + 'text-xs' + 'font-bold'"
+    ]
+  },
+  "colors": {
+    "palette_name": "Academic Neo-Brutalism",
+    "mode_strategy": "Smart Toggle (Light = Paper/Focus, Dark = Deep Space/Late Night)",
+    "light_theme": {
+      "background": "#FDFDFD",
+      "foreground": "#0F172A",
+      "card": "#FFFFFF",
+      "card_foreground": "#0F172A",
+      "popover": "#FFFFFF",
+      "popover_foreground": "#0F172A",
+      "primary": "#4F46E5",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#F1F5F9",
+      "secondary_foreground": "#0F172A",
+      "muted": "#F8FAFC",
+      "muted_foreground": "#64748B",
+      "accent": "#EC4899",
+      "accent_foreground": "#FFFFFF",
+      "destructive": "#EF4444",
+      "destructive_foreground": "#FFFFFF",
+      "border": "#E2E8F0",
+      "input": "#E2E8F0",
+      "ring": "#4F46E5"
+    },
+    "dark_theme": {
+      "background": "#020617",
+      "foreground": "#F8FAFC",
+      "card": "#0F172A",
+      "card_foreground": "#F8FAFC",
+      "popover": "#0F172A",
+      "popover_foreground": "#F8FAFC",
+      "primary": "#818CF8",
+      "primary_foreground": "#0F172A",
+      "secondary": "#1E293B",
+      "secondary_foreground": "#F8FAFC",
+      "muted": "#1E293B",
+      "muted_foreground": "#94A3B8",
+      "accent": "#F472B6",
+      "accent_foreground": "#FFFFFF",
+      "destructive": "#7F1D1D",
+      "destructive_foreground": "#F8FAFC",
+      "border": "#1E293B",
+      "input": "#1E293B",
+      "ring": "#818CF8"
+    },
+    "special_colors": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "info": "#3B82F6",
+      "teacher_badge": "#7C3AED",
+      "student_badge": "#059669"
+    }
+  },
+  "visual_enhancers": {
+    "radius": "0.75rem",
+    "glassmorphism": {
+      "enabled": true,
+      "classes": "bg-background/80 backdrop-blur-xl border-b border-border/50"
+    },
+    "textures": {
+      "noise_opacity": "0.03",
+      "usage": "Overlay on solid backgrounds to prevent 'digital flatness'"
+    },
+    "shadows": {
+      "card": "0 1px 2px 0 rgb(0 0 0 / 0.05)",
+      "hover": "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)",
+      "glow": "0 0 20px -5px var(--primary)"
+    }
+  },
+  "layout_strategies": {
+    "dashboard": {
+      "type": "Sidebar + Content Area",
+      "grid": "grid-cols-[280px_1fr]",
+      "mobile_behavior": "Sheet/Drawer for sidebar",
+      "spacing": "p-6 md:p-8 lg:p-10"
+    },
+    "classroom_view": {
+      "type": "Three-Column Stream",
+      "grid": "grid-cols-[240px_1fr_300px]",
+      "columns": [
+        "Channels/Topics List (Left)",
+        "Chat/Discussion Stream (Center - Fluid)",
+        "Thread Details/Pinned/Members (Right)"
+      ]
+    },
+    "marketing_landing": {
+      "type": "Bento Grid (Mode A)",
+      "grid": "grid-cols-1 md:grid-cols-12 gap-8",
+      "hero_span": "col-span-full md:col-span-8",
+      "feature_span": "col-span-4"
+    }
+  },
+  "components": {
+    "buttons": {
+      "style": "Pill-shaped or Soft Rectangle (rounded-lg)",
+      "interaction": "transform active:scale-95 transition-all duration-200",
+      "variants": {
+        "primary": "bg-primary text-primary-foreground shadow-lg shadow-primary/25 hover:bg-primary/90",
+        "ghost": "hover:bg-accent/10 hover:text-accent"
+      }
+    },
+    "cards": {
+      "style": "Flat with 1px border, no shadow by default. Hover adds shadow + lift.",
+      "classes": "border border-border bg-card text-card-foreground rounded-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-lg"
+    },
+    "inputs": {
+      "style": "Deep background, no border until focus",
+      "classes": "bg-muted/50 border-transparent focus:bg-background focus:border-primary focus:ring-2 focus:ring-primary/20 h-12"
+    },
+    "avatars": {
+      "style": "Squircle (rounded-[35%]) instead of perfect circle for modern feel"
+    }
+  },
+  "image_assets": {
+    "login_hero": {
+      "url": "https://images.pexels.com/photos/6146978/pexels-photo-6146978.jpeg",
+      "alt": "Diverse students collaborating",
+      "usage": "Split screen login page (Right side)"
+    },
+    "teacher_dashboard_banner": {
+      "url": "https://images.pexels.com/photos/5905936/pexels-photo-5905936.jpeg",
+      "alt": "Modern teacher presentation",
+      "usage": "Welcome banner background with overlay"
+    },
+    "empty_states": {
+      "url": "https://images.pexels.com/photos/5477785/pexels-photo-5477785.jpeg",
+      "alt": "Abstract geometric shapes",
+      "usage": "Background for 404 or Empty Data states"
+    },
+    "placeholders": {
+      "avatar_1": "https://images.pexels.com/photos/5966011/pexels-photo-5966011.jpeg",
+      "avatar_2": "https://images.pexels.com/photos/8409850/pexels-photo-8409850.jpeg"
+    }
+  },
+  "motion": {
+    "library": "framer-motion",
+    "transitions": {
+      "page_load": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.4, "ease": "easeOut" }
+      },
+      "list_item": {
+        "initial": { "opacity": 0, "x": -20 },
+        "animate": { "opacity": 1, "x": 0 }
+      }
+    }
+  },
+  "accessibility": {
+    "contrast": "APCA Preferred. Text-on-primary must be white or very dark slate.",
+    "focus_states": "Visible ring-2 ring-offset-2 ring-primary",
+    "reduced_motion": "Respect user preference via 'motion-safe' classes"
+  },
+  "instructions_to_main_agent": [
+    "1. INSTALL FONTS: Add the Google Fonts imports to index.css immediately.",
+    "2. CONFIGURE TAILWIND: Update tailwind.config.js with the specific colors and border radius defined above.",
+    "3. CUSTOMIZE SHADCN: Do not use the default 'zinc' style. Force the 'slate' and 'indigo' palette.",
+    "4. LAYOUT: Build the 'Classroom View' using a Resizable Panel Group (shadcn/resizable) for the 3-column layout.",
+    "5. AUTH PAGES: Use a split layout. Left: Form (Clean), Right: Image (Artistic/Emotional).",
+    "6. SOCKET.IO: Ensure typing indicators are subtle (dots animation) and don't shift layout.",
+    "7. DATA-TESTID: Every interactive element (Button, Input, Link) MUST have a data-testid attribute."
+  ],
+  "universal_guidelines": [
+    "Avoid 'AI Slop': No generic centered layouts. Use asymmetry.",
+    "Dark Mode: Do not use pure black (#000000). Use Slate-950 (#020617).",
+    "Spacing: Use 'gap-6' or 'gap-8' by default. Give content room to breathe.",
+    "Toasts: Use 'sonner' for all notifications.",
+    "Icons: Use 'lucide-react' with stroke-width={1.5} for elegance."
+  ]
+}
