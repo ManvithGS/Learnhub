@@ -167,7 +167,7 @@ export default function Layout({ children }) {
               variant="ghost"
               size="icon"
               onClick={toggleTheme}
-              data-testid="theme-toggle-btn"
+              data-testid="theme-toggle"
             >
               {theme === 'light' ? (
                 <Moon className="w-5 h-5" strokeWidth={1.5} />
@@ -261,7 +261,7 @@ export default function Layout({ children }) {
                   Profile
                 </DropdownMenuItem>
                 <DropdownMenuSeparator />
-                <DropdownMenuItem onClick={handleLogout} className="text-destructive" data-testid="logout-menu-item">
+                <DropdownMenuItem onClick={handleLogout} className="text-destructive" data-testid="logout-btn">
                   <LogOut className="w-4 h-4 mr-2" />
                   Log out
                 </DropdownMenuItem>
